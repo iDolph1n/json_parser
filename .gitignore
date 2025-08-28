@@ -1,0 +1,27 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+*.class
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS-системы
+.DS_Store
+Thumbs.db
+
+# Конфигурации среды
+.vscode/
+
+# Файлы сборки и временные файлы
+*.tmp
+*.swp
